@@ -1,6 +1,6 @@
 # PDFs (e.g., reference papers)
 *.pdf
-
+Dataset/n64_env_dataset
 # Python
 __pycache__/
 *.py[cod]
