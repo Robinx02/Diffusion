@@ -46,6 +46,6 @@ class LinearNoiseScheduler:
 
             return mean + sigma * z ,x_original
 
-
+print("code ran without issues")
 
 
